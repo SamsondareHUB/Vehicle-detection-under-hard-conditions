@@ -1,0 +1,8 @@
+ultralytics>=8.2.0
+opencv-python>=4.9.0
+lxml>=5.2.0
+PyYAML>=6.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+tqdm>=4.66.0

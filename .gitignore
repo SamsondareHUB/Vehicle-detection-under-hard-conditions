@@ -8,6 +8,8 @@ venv/
 # Data & model artifacts (too large for git — document how to get them instead)
 raw_data/
 dataset/
+images/
+labels/
 runs/
 predictions/
 *.pt
