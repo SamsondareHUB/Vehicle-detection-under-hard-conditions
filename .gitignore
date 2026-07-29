@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Data & model artifacts (too large for git — document how to get them instead)
+raw_data/
+dataset/
+runs/
+predictions/
+*.pt
+!yolov8n.pt.md
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
