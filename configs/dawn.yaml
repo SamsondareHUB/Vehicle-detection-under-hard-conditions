@@ -1,0 +1,12 @@
+path: C:/Users/Admin/Desktop/vehicle_detection_adverse_weather/vehicle-detection-hard-conditions/dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: car
+  1: bus
+  2: truck
+  3: motorcycle
+  4: bicycle
+  5: person
